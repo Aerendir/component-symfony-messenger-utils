@@ -20,9 +20,11 @@ use Symfony\Component\Messenger\MessageBusInterface;
 
 final readonly class Rescheduler
 {
-    public function __construct(private LoggerInterface $logger, private MessageBusInterface $commandBus, private DoctrineMessageFinder $doctrineMessageFinder)
-    {
-    }
+    public function __construct(
+        private LoggerInterface $logger,
+        private MessageBusInterface $commandBus,
+        private DoctrineMessageFinder $doctrineMessageFinder,
+    ) {}
 
     public function reschedule(object $message, int $delayUnits, string $delayPeriod, bool $ensureUniqueness = true): void
     {

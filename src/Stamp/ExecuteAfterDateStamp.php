@@ -28,9 +28,7 @@ final class ExecuteAfterDateStamp
     /**
      * Disable instantiation.
      */
-    private function __construct()
-    {
-    }
+    private function __construct() {}
 
     public static function executeAfter(\DateTimeInterface $executeAfter): DelayStamp
     {
