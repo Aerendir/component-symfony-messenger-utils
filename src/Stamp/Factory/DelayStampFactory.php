@@ -31,9 +31,7 @@ final class DelayStampFactory
     /**
      * Disable instantiation.
      */
-    private function __construct()
-    {
-    }
+    private function __construct() {}
 
     public static function delayUntil(\DateTimeInterface $executeAfter): DelayStamp
     {

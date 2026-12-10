@@ -22,8 +22,9 @@ abstract class AbstractCommandHandler
     private bool $successful;
     private readonly AnsiToHtmlConverter $ansiConverter;
 
-    public function __construct(private readonly string $kernelProjectDir)
-    {
+    public function __construct(
+        private readonly string $kernelProjectDir,
+    ) {
         $theme                  = new ShqTheme();
         $this->ansiConverter    = new AnsiToHtmlConverter($theme);
     }

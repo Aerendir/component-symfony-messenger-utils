@@ -23,8 +23,11 @@ final readonly class DoctrineMessageFinder
 {
     private Connection $connection;
 
-    public function __construct(EntityManagerInterface $entityManager, private PropertyAccessorInterface $propertyAccessor, private PropertyInfoExtractorInterface $propertyInfoExtractor)
-    {
+    public function __construct(
+        EntityManagerInterface $entityManager,
+        private PropertyAccessorInterface $propertyAccessor,
+        private PropertyInfoExtractorInterface $propertyInfoExtractor,
+    ) {
         $this->connection            = $entityManager->getConnection();
     }
 
